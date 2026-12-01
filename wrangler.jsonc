@@ -1,0 +1,25 @@
+
+{
+  "name": "telegram-countdown-bot",
+  "main": "src/entry.py",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": [
+    "python_workers"
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "COUNTDOWNS",
+        "class_name": "Countdown"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "Countdown"
+      ]
+    }
+  ]
+}
